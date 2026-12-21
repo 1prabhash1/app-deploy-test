@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Stardive</string>
+    <string name="accessibility_service_label">Stardive Voice Control</string>
+    <string name="accessibility_service_description">Reads on-screen controls, takes screenshots during active voice sessions, and performs taps, swipes, and typing that you ask for.</string>
+    <string name="notification_channel_name">Voice Session</string>
+    <string name="notification_channel_description">Shows what Stardive heard and is doing during an active session, with a Stop button.</string>
+    <string name="tagline_idle">Tap Talk, then leave the app and speak.</string>
+    <string name="action_talk">Talk</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_stopping">Stopping…</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_done">Done</string>
+    <string name="section_api_keys">API Keys</string>
+    <string name="section_models">Models</string>
+    <string name="section_system">Permissions &amp; Control</string>
+    <string name="section_safety">Safety</string>
+    <string name="section_diagnostics">Diagnostics</string>
+    <string name="keys_stored_notice">Keys are encrypted in Android Keystore on this device.</string>
+    <string name="label_actions">Actions</string>
+    <string name="label_voice_input">Voice input</string>
+    <string name="label_recent_taps">Recent taps</string>
+    <string name="label_skip_countdowns">Skip action countdowns</string>
+    <string name="skip_warning_title">Skip action countdowns?</string>
+    <string name="skip_warning_body">Stardive can send messages, post, make payments, or delete items immediately, even if it misunderstands you. You won’t have time to cancel. This stays on until you turn it off.</string>
+    <string name="skip_warning_confirm">Skip Countdowns</string>
+    <string name="countdown_on_hint">By default, Stardive gives you three seconds to cancel actions it identifies as risky.</string>
+    <string name="countdown_off_hint">Actions run without a countdown. Turn this off to restore the time to cancel.</string>
+    <string name="recent_taps_empty">No recent taps</string>
+    <string name="recent_taps_footer">Newest first. Each attempted tap shows the target, screen coordinates and age of the screen used to choose it. Up to 20 entries stay in memory until the app closes.</string>
+    <string name="recent_taps_clear">Clear tap history</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Stardive",
+  "description": "Voice agent that listens, reads the screen via Android Accessibility, and taps, types, and swipes across apps with OpenRouter and Soniox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
